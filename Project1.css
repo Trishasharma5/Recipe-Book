@@ -1,0 +1,152 @@
+ * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+ }
+
+ .container {
+     background-color: #f5f7fa;
+     background-image: linear-gradient(135deg, #f9fbfe 0%, #b8c7dd 100%);
+     min-height: 100%;
+     width: 100%; 
+     overflow-x: hidden;
+    
+ }
+
+ .navcontainer {
+     width: 100%;
+    padding-left: 15px; 
+    padding-right: 15px;
+     background: linear-gradient(270deg, #0ee6dd 0.000%, #00a9e8 50.000%, #5057f3 100.000%);
+     min-height: 50px;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+ }
+
+ #navlist {
+     color: white;
+     /* margin-left: 15px; */
+     /* margin-right: 15px; 
+     padding: 10px;
+     */
+     width: 100%;
+     list-style: none;
+     font-size: 1.5rem;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+ }
+
+ nav {
+     width: 100%;
+ }
+
+ #navlogo {
+     font-size: 1.6rem;
+ }
+
+ a {
+     text-decoration: none;
+     color: azure;
+ }
+
+ #navItems {
+     display: flex;
+     gap: 25px;
+ }
+
+ .contentBox {
+     width: 60%;
+     padding:2.5rem ;
+     margin: auto;
+     border-radius: 10px;
+     box-shadow: 3px 1px 30px black;
+     display: flex;
+     flex-direction: column;
+     gap: 100px;
+     
+    
+ }
+ .ingbox{
+    font-size: 1.5rem;
+ }
+ .recibox{
+    font-size: 1.5rem;
+ }
+ .recilist{
+    font-size: 1rem;
+ }
+ .inglist{
+    font-size:1rem ;
+ }
+ .item{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    
+ }
+ .left{
+    display: flex;
+    gap: 20px;
+    flex-direction:column ;
+ }
+ .left h2{
+    font-size: 2rem;
+    text-decoration-line:underline;
+    
+ }
+ .right{
+    position:relative ;
+    transition: all 0.2s linear 0s;
+
+ }
+ .right .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 98%;
+    width: 100%;
+    background-color: rgba(15, 12, 12, 0.662);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius:10px ;
+    opacity: 0;
+ }
+ .right .overlay span{
+    color: azure;
+    font-size: 1rem;
+ }
+.right:hover{
+    transition: all 0.2s linear 0s;
+    transform: scale(1.05);
+    
+}
+.right:hover .overlay{
+    opacity: 1;
+}
+
+.right img{
+width: 15rem;
+height: 9rem;
+border-radius: 10px;
+}
+
+
+
+ .footerBox {
+     width: 100%;
+     color: azure;
+     background: linear-gradient(270deg, #0ee6dd 0.000%, #00a9e8 50.000%, #5057f3 100.000%);
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     min-height: 30px;
+
+ }
+
+ .footerBox p {
+     font-size: 0.9rem;
+     
+ }
